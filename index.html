@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pet&Style</title>
+  <link rel="stylesheet" href="./src/output.css">
+</head>
+
+<body class="bg-gray-600 min-h-screen">
+
+  <!-- HEADER -->
+  <header class="flex items-center justify-between px-6 py-4 bg-green-600">
+    <img src="img/logo petshoop.png" alt="logo " class="w-20 h-15">
+
+    <h1 class="text-4xl font-bold text-white drop-shadow-lg">
+      Pet&Style
+    </h1>
+
+    <div class="flex gap-4">
+      <button class="px-4 py-2 bg-green-800 text-white rounded hover:bg-green-900 transition">
+        Principal
+      </button>
+      <button class="px-4 py-2 bg-green-800 text-white rounded hover:bg-green-900 transition">
+        Serviços
+      </button>
+      <button class="px-4 py-2 bg-green-800 text-white rounded hover:bg-green-900 transition">
+        Contato
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="p-10">
+
+    <div class="border-2 border-green-600 shadow-2xl bg-black text-green-600 rounded-2xl p-10 mb-10">
+
+      <h2 class="font-bold text-5xl mb-4">
+        Melhor estilo para seu pet 🐶🐾
+      </h2>
+
+      <p class="text-2xl text-white mb-6">
+        Banho, tosa e acessórios exclusivos para deixar seu melhor amigo ainda mais estiloso.
+      </p>
+
+      <button class="bg-green-600 text-2xl text-white p-3 w-full rounded-2xl hover:bg-green-700 transition">
+        Agendar
+      </button>
+
+    </div>
+
+    <div class="w-full h-[500px] overflow-hidden mb-10">
+      <img src="img/cachorrinho branco.jpg"
+        alt="cachorro tomando banho"
+        class="w-full h-full object-cover border-2 border-green-600 rounded-2xl">
+    </div>
+
+    <!-- SERVIÇOS -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
+
+      <!-- Card 1 -->
+       
+      <div class="bg-white rounded-2xl shadow-xl overflow-hidden border border-gray-200 p-6">
+        <img src="img/cachorrotomando banho card-01.jpg "
+        class=" w-full h-48 rounded-t-lg ">
+        <h3 class="text-2xl font-bold text-gray-800 mb-2">
+          Banho Premium 🛁
+        </h3>
+
+        <p class="text-green-600 font-semibold mb-2">
+          R$ 49,90
+        </p>
+
+        <p class="text-gray-600 mb-5">
+          Tratamento completo com shampoo especial e hidratação.
+        </p>
+
+        <button class="w-full bg-green-600 text-white py-3 rounded-xl font-semibold hover:bg-green-700 transition">
+          Agendar
+        </button>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white rounded-2xl shadow-xl overflow-hidden border border-gray-200 p-6">
+        <img src="img/tosa de cachorro.jpg" alt="tosa de cachorro"
+        class="w-full h-48 rounded-t-lg">
+        <h3 class="text-2xl font-bold text-gray-800 mb-2">
+          Tosa Completa ✂️
+        </h3>
+
+        <p class="text-green-600 font-semibold mb-2">
+          R$ 69,90
+        </p>
+
+        <p class="text-gray-600 mb-5">
+          Corte profissional para deixar seu pet ainda mais estiloso.
+        </p>
+
+        <button class="w-full bg-green-600 text-white py-3 rounded-xl font-semibold hover:bg-green-700 transition">
+          Agendar
+        </button>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white rounded-2xl shadow-xl overflow-hidden border border-gray-200 p-6">
+        <img src="img/gato escovando dente.jpg" alt="tosa de cachorro"
+        class="w-full h-48 rounded-t-lg">
+        <h3 class="text-2xl font-bold text-gray-800 mb-2">
+          Higiene & Cuidados 🦷
+        </h3>
+
+        <p class="text-green-600 font-semibold mb-2">
+          R$ 39,90
+        </p>
+
+        <p class="text-gray-600 mb-5">
+          Limpeza de ouvidos, corte de unhas e cuidados especiais.
+        </p>
+
+        <button class="w-full bg-green-600 text-white py-3 rounded-xl font-semibold hover:bg-green-700 transition">
+          Agendar
+        </button>
+      </div>
+
+    </div>
+
+    <!-- DEPOIMENTOS -->
+    <h2 class="text-4xl font-bold text-center text-white mb-8">
+      Depoimentos
+    </h2>
+
+    <div class="grid md:grid-cols-3 gap-6 mb-16">
+
+      <div class="p-6 bg-white rounded-2xl shadow-md text-center">
+        <p class="text-gray-700">
+          Atendimento incrível! Meu cachorro voltou super feliz e cheiroso.
+        </p>
+        <p class="mt-3 font-semibold text-green-600">
+          — Carlos Mendes —
+        </p>
+      </div>
+
+      <div class="p-6 bg-white rounded-2xl shadow-md text-center">
+        <p class="text-gray-700">
+          Equipe muito atenciosa e ambiente organizado. Recomendo demais!
+        </p>
+        <p class="mt-3 font-semibold text-green-600">
+          — Juliana Rocha —
+        </p>
+      </div>
+
+      <div class="p-6 bg-white rounded-2xl shadow-md text-center">
+        <p class="text-gray-700">
+          Melhor petshop da região! Meu pet sempre sai renovado.
+        </p>
+        <p class="mt-3 font-semibold text-green-600">
+          — Rafael Lima —
+        </p>
+      </div>
+
+    </div>
+
+    <!-- FORMULÁRIO -->
+    <div class="bg-white p-8 rounded-2xl shadow-xl max-w-xl mx-auto">
+
+      <h2 class="text-3xl font-bold text-center mb-6 text-gray-800">
+        Agende um Atendimento
+      </h2>
+
+      <form class="space-y-4">
+
+        <div>
+          <label class="block mb-1 font-semibold">Seu Nome</label>
+          <input type="text"
+            class="w-full border rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-green-600">
+        </div>
+
+        <div>
+          <label class="block mb-1 font-semibold">Nome do Pet</label>
+          <input type="text"
+            class="w-full border rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-green-600">
+        </div>
+
+        <div>
+          <label class="block mb-1 font-semibold">Serviço</label>
+          <select
+            class="w-full border rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-green-600">
+            <option>Banho Premium</option>
+            <option>Tosa Completa</option>
+            <option>Higiene & Cuidados</option>
+          </select>
+        </div>
+
+        <button type="submit"
+          class="w-full bg-green-600 text-white py-3 rounded-xl font-semibold hover:bg-green-700 transition">
+          Confirmar Agendamento
+        </button>
+
+      </form>
+
+    </div>
+
+  </section>
+
+</body>
+</html>
